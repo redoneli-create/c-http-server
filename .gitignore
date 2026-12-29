@@ -1,0 +1,16 @@
+# build output
+httpd
+httpd.exe
+*.o
+
+# python
+__pycache__/
+*.pyc
+
+# test artifacts
+.tmp/
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
